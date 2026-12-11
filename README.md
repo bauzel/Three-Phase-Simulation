@@ -38,18 +38,7 @@ Both topologies were evaluated in the time domain, frequency domain (`powergui` 
 ---
 
 ## Visual Showcase
-
-### Real-Time RMS Dashboard Comparison
-| Case 1: Ungrounded $Y\text{-}Y$ (Fault State) | Case 2: $\Delta\text{-}Y_g$ (Mitigated State) |
-| :---: | :---: |
-| ![Y-Y Dashboard](assets/dashboard_yy.png) | ![Delta-Yg Dashboard](assets/dashboard_deltayg.png) |
-
-### Frequency-Domain FFT Harmonic Spectra
-| Case 1: Ungrounded $Y\text{-}Y$ ($\text{THD} = 5.01\%$) | Case 2: $\Delta\text{-}Y_g$ ($\text{THD} = 0.00\%$) |
-| :---: | :---: |
-| ![Y-Y FFT](assets/fft_yy.png) | ![Delta-Yg FFT](assets/fft_deltayg.png) |
-
----
+ https://youtu.be/T2Os1vE_RR8
 
 ## Requirements & Compatibility
 
@@ -60,7 +49,5 @@ Both topologies were evaluated in the time domain, frequency domain (`powergui` 
 ---
 
 ## License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
